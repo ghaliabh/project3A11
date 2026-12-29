@@ -77,7 +77,7 @@ WSGI_APPLICATION = 'GestionCabinetMedical.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'tayssir.sqlite3',
+        'NAME': BASE_DIR / 'ghalia.sqlite3',
     }
 }
 
