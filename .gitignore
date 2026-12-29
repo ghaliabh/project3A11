@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 *.pyc
 db.sqlite3
@@ -7,3 +8,27 @@ venv/
 .idea/
 .vscode/
 *.sqlite3
+=======
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Django
+.env
+db.sqlite3
+*.sqlite3
+*.log
+media/
+staticfiles/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+>>>>>>> 5368ddf602266b16133370d33fb9b140ace78b30
